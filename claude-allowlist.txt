@@ -190,6 +190,8 @@ andreashandel.com
 *.andreashandel.com
 instructure.com
 *.instructure.com
+gaussianprocess.org
+*.gaussianprocess.org
 downforeveryoneorjustme.com
 *.downforeveryoneorjustme.com
 kaggle.com
